@@ -10,6 +10,7 @@ ręcznie, bo następna publikacja nadpisze zmiany.
 
 - `INDEX.TXT` – lista aplikacji: `ID PROGRAM.BIN SHA256 PLIK:SHA256...`, `@format 2`, `@serial`
 - `INDEX.SIG` – podpis ECDSA P-256 (SHA-256, DER) pliku `INDEX.TXT`
+- `LICENSE` – wolno używać i rozdawać bez zmian
 - `ID/` – dla każdej aplikacji: `APP.CFG` (opis, kategoria, uprawnienia), program `*.BIN`,
   `LOGO.BMP` i zrzuty ekranu `SHOT*.BMP`
 
